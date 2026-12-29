@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 RUNTIME = Path(os.environ.get("MEMORY_AGENT_RUNTIME", ROOT.parent / "tmp" / "q35"))
 
 MODEL_FILE = "model.gguf"

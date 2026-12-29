@@ -14,6 +14,20 @@
 
 ![合成对话回放与工作记忆面板](docs/demo.png)
 
+## 目录导航
+
+| 目录 | 内容 |
+| --- | --- |
+| [shiyi/](shiyi/) | 对话、记忆管理、检索与本地服务，网页请求从 [webapp.py](shiyi/webapp.py) 进入 |
+| [web/](web/) | 网页、样式与交互 |
+| [experiments/](experiments/) | 综合评测、消融实验与旧版对照 |
+| [bench/](bench/) | 合成题目、逐条回答、指标与对照图表 |
+| [tests/](tests/) | 单元测试 |
+| [scripts/](scripts/) | 依赖安装、模型准备、浏览器与真实模型检查 |
+| [docs/](docs/) | 评测报告与演示截图 |
+
+以下命令都在仓库根目录运行。Python 子模块使用 `python -m 包名.模块名` 调用。
+
 ## 系统如何处理一轮对话
 
 ```mermaid
@@ -32,11 +46,11 @@ flowchart TD
   D --> K[程序核对时间冲突]
 ```
 
-- **短期记忆**。按会话读取最近 12 轮。输入受上下文预算限制。关联事实已经变化时跳过失效轮次，避免整段历史一起丢失。实现见 [conversation.py](conversation.py)。
-- **工作记忆**。模型判断延续、换题或确认安排，提取需要增加和撤销的条件。程序校验用户原话并合并到会话状态，保存在每轮的 trace 中。实现见 [working.py](working.py) 和 [planner.py](planner.py)。
-- **长期记忆**。常用属性存在 facts 表，开放属性保存在 memories 表。检索结合实体、词面重合与 BGE 余弦相似度。默认向量阈值 0.45，最多保留与最高分相差 0.07 以内的前三项。见 [vectors.py](vectors.py)、[retrieval.py](retrieval.py)。
-- **遗忘和反思**。部分字段按半衰期衰减，近期使用会延长保留时间。保留分不超过 0.25 的记录进入休眠。日程到期单独处理。反思需至少三条去重证据，推测与原始事实分开。见 [lifecycle.py](lifecycle.py)、[reflection.py](reflection.py)。
-- **兴趣排序**。已决定的活动提供较弱证据，参与按不同日期计数，近期评价影响分数。计划、实际参与、明确喜好分开处理。权重是手工设定的启发式参数，详见 [interests.py](interests.py)。
+- **短期记忆**。按会话读取最近 12 轮。输入受上下文预算限制。关联事实已经变化时跳过失效轮次，避免整段历史一起丢失。实现见 [conversation.py](shiyi/conversation.py)。
+- **工作记忆**。模型判断延续、换题或确认安排，提取需要增加和撤销的条件。程序校验用户原话并合并到会话状态，保存在每轮的 trace 中。实现见 [working.py](shiyi/working.py) 和 [planner.py](shiyi/planner.py)。
+- **长期记忆**。常用属性存在 facts 表，开放属性保存在 memories 表。检索结合实体、词面重合与 BGE 余弦相似度。默认向量阈值 0.45，最多保留与最高分相差 0.07 以内的前三项。见 [vectors.py](shiyi/vectors.py)、[retrieval.py](shiyi/retrieval.py)。
+- **遗忘和反思**。部分字段按半衰期衰减，近期使用会延长保留时间。保留分不超过 0.25 的记录进入休眠。日程到期单独处理。反思需至少三条去重证据，推测与原始事实分开。见 [lifecycle.py](shiyi/lifecycle.py)、[reflection.py](shiyi/reflection.py)。
+- **兴趣排序**。已决定的活动提供较弱证据，参与按不同日期计数，近期评价影响分数。计划、实际参与、明确喜好分开处理。权重是手工设定的启发式参数，详见 [interests.py](shiyi/interests.py)。
 
 ## 在 Windows 上运行
 
@@ -45,31 +59,31 @@ flowchart TD
 ```powershell
 git clone https://github.com/Yusheng0420/shiyi-memory-agent.git
 Set-Location shiyi-memory-agent
-./setup_vectors.ps1
-./setup_runtime.ps1
+./scripts/setup_vectors.ps1
+./scripts/setup_runtime.ps1
 ./.venv/Scripts/python.exe -X utf8 launch.py
 ```
 
-默认网页地址为 [127.0.0.1:18731](http://127.0.0.1:18731/)，模型服务端口为 18135。后续可双击“启动拾忆.cmd”。按 Ctrl+C 停止启动器及其启动的模型进程。也可以使用 `./run.ps1 -Web`。
+默认网页地址为 [127.0.0.1:18731](http://127.0.0.1:18731/)，模型服务端口为 18135。后续可双击“启动拾忆.cmd”。按 Ctrl+C 停止启动器及其启动的模型进程。也可以使用 `./scripts/run.ps1 -Web`。
 
-[config.py](config.py) 默认从仓库同级的 `tmp/q35` 读取 `model.gguf` 和 `server/llama-server.exe`。自定义路径时，给 setup_runtime.ps1 传入 -Runtime，并将环境变量 MEMORY_AGENT_RUNTIME 设为相同的绝对路径。运行库下载脚本仅面向 Windows x64。模型上下文上限 8192，单槽推理，关闭思考模式。
+[config.py](shiyi/config.py) 默认从仓库同级的 `tmp/q35` 读取 `model.gguf` 和 `server/llama-server.exe`。自定义路径时，给 setup_runtime.ps1 传入 -Runtime，并将环境变量 MEMORY_AGENT_RUNTIME 设为相同的绝对路径。运行库下载脚本仅面向 Windows x64。模型上下文上限 8192，单槽推理，关闭思考模式。
 
 聊天记录和记忆以明文保存在本机的 memory.sqlite3。默认网页供单人本机使用，没有多用户认证，请勿向公网开放。关闭自动记忆仍会保存聊天。删除会话与清除长期记忆是独立操作。仓库中的示例与评测均使用合成资料。
 
 ## 怎么验证
 
-无需下载模型时，用 Python 直接运行 `python summarize_bench.py` 核对仓库中已保存的实验结果。完整复跑时保持模型服务开启，另开一个 PowerShell 窗口。
+无需下载模型时，用 Python 直接运行 `python -m experiments.summarize_bench` 核对仓库中已保存的实验结果。完整复跑时保持模型服务开启，另开一个 PowerShell 窗口。
 
 ```powershell
 $py = "./.venv/Scripts/python.exe"
 & $py -X utf8 -m unittest -q
-& $py -X utf8 benchmark.py
-& $py -X utf8 benchmark_chat.py
-& $py -X utf8 benchmark_unseen.py
-& $py -X utf8 summarize_bench.py
+& $py -X utf8 -m experiments.benchmark
+& $py -X utf8 -m experiments.benchmark_chat
+& $py -X utf8 -m experiments.benchmark_unseen
+& $py -X utf8 -m experiments.summarize_bench
 ```
 
-复跑会更新 bench 下的相应结果。各场景使用内存数据库，不需要个人聊天文件。额外的界面测试需要本机 Chrome 和 Playwright，可在项目虚拟环境中安装 playwright 后运行 check_layers_browser.py。
+复跑会更新 bench 下的相应结果。各场景使用内存数据库，不需要个人聊天文件。额外的界面测试需要本机 Chrome 和 Playwright，可在项目虚拟环境中安装 playwright 后运行 `python -m scripts.check_layers_browser`。
 
 ## 实验结果
 
@@ -87,7 +101,7 @@ C 组把过期讲座当成当前安排。A、B 两组没有读取日程，统一
 
 网页后端在同一开发集上从 78/100 提升到 100/100。另写的 12 条新问法命中 9 条，其中资料问答 6/6，对话回忆 3/6。后者仍会在换一种说法后丢失上文。
 
-更多结果见 [实验报告](docs/evaluation.md)、[逐题输入](bench/cases.json)、[500 条原始结果](bench/runs.jsonl) 和 [两版多轮对话](layers_comparison.html)。HTML 请下载后在浏览器中打开。场景由少量模板变换得到，结果只反映这些任务上的表现。
+更多结果见 [实验报告](docs/evaluation.md)、[逐题输入](bench/cases.json)、[500 条原始结果](bench/runs.jsonl) 和 [两版多轮对话](bench/layers_comparison.html)。HTML 请下载后在浏览器中打开。场景由少量模板变换得到，结果只反映这些任务上的表现。
 
 ## 参考资料与许可
 

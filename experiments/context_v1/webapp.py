@@ -9,12 +9,12 @@ from pathlib import Path
 from threading import Lock
 from urllib.request import urlopen
 
-import config
-from planner import process
-from agent import Memory, complete
-from conversation import MAX_TURNS, respond, versions
+from experiments.context_v1 import config
+from experiments.context_v1.planner import process
+from experiments.context_v1.agent import Memory, complete
+from experiments.context_v1.conversation import MAX_TURNS, respond, versions
 
-WEB = Path(__file__).parent / "web"
+WEB = config.ROOT / "web"
 USER = "demo"
 LOCK = Lock()
 
@@ -48,7 +48,7 @@ def chat(mem, encoder, line, auto, history=(), *, reflection=True):
     if timed:
         report.update(action="按日期查询", keys=[x[0] for x in timed])
         return timed[0][1], report
-    from vectors import VectorIndex, cascade
+    from shiyi.vectors import VectorIndex, cascade
     trace = cascade(VectorIndex(mem, encoder), USER, line, complete, search=report.get("search",""))
     report.update(action="检索记忆", keys=[k for k,v in trace.facts], lexical=trace.lexical,
                   semantic=trace.semantic, scores=trace.vector_scores or [], tokens=trace.tokens,
@@ -165,7 +165,7 @@ if __name__ == "__main__":
     p.add_argument("--db",default=config.DB_PATH)
     p.add_argument("--port",type=int,default=config.WEB_PORT)
     opts = p.parse_args()
-    from vectors import Encoder
+    from shiyi.vectors import Encoder
     with closing(Memory(opts.db).db) as db:
         db.execute("""CREATE TABLE IF NOT EXISTS web_turns(
             chat INTEGER,question TEXT,reply TEXT,trace TEXT,ts INTEGER)""")

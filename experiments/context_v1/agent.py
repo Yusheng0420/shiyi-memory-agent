@@ -1,8 +1,8 @@
 import json
-import config
-from extraction import extract, extract_memories
-from lifecycle import Lifecycle, memory_retention, DAY
-from retrieval import retrieve, needs_memories
+from experiments.context_v1 import config
+from shiyi.extraction import extract, extract_memories
+from shiyi.lifecycle import Lifecycle, memory_retention, DAY
+from shiyi.retrieval import retrieve, needs_memories
 import re
 import sqlite3
 from urllib.request import Request, urlopen
@@ -51,7 +51,7 @@ class Memory(Lifecycle):
                     op="UPDATE OF value" + (",invalid_at,expires,polarity" if table=="memories" else "")
                 self.db.execute(f"""CREATE TRIGGER IF NOT EXISTS reset_reflection_{table}_{op.split()[0]}
                     AFTER {op} ON {table} BEGIN DELETE FROM reflections WHERE user={ref}.user; END""")
-        from interests import setup
+        from shiyi.interests import setup
         setup(self.db)
         self.setup(**options)
 
@@ -230,7 +230,7 @@ def main():
     parser.add_argument("--user", default="demo")
     parser.add_argument("--manual", action="store_true")
     parser.add_argument("--routing", choices=["classic", "cascade"], default="classic")
-    from conversation import respond, versions, MAX_TURNS
+    from experiments.context_v1.conversation import respond, versions, MAX_TURNS
     from collections import deque
     history = deque(maxlen=MAX_TURNS)
     args = parser.parse_args()
@@ -240,7 +240,7 @@ def main():
     memory = Memory()
     index = None
     if args.routing == "cascade":
-        from vectors import Encoder, VectorIndex, cascade
+        from shiyi.vectors import Encoder, VectorIndex, cascade
         index = VectorIndex(memory, Encoder())
     if not args.manual:
         print("自动记忆已开启，资料保存在本机。输入 /临时 加空格可跳过本轮写入。")
@@ -279,7 +279,7 @@ def main():
                 temporary = line.startswith("/临时 ")
                 if temporary:
                     line = line[4:].strip()
-                from planner import process
+                from experiments.context_v1.planner import process
                 report = dict(keys=[])
                 try:
                     answer = process(memory,user,line,not args.manual and not temporary,

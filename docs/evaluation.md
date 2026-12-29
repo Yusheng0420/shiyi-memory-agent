@@ -10,7 +10,7 @@
 
 ## 2. 组件消融
 
-[benchmark.py](../benchmark.py) 用五组配置回答同一组题。A 只有问题。B 增加最近两条用户发言。C 再通过 BGE 取相似事实。D 把保留策略从 keep 改为 adaptive，使到期记录在检索前失效。E 对早期条件调用真实的工作记忆提取器，再把状态交给回答模型。各组都使用同一个短答提示。这个设计人为缩短上下文窗口以观察组件贡献，不能把 E 等同于整个网页系统。
+[benchmark.py](../experiments/benchmark.py) 用五组配置回答同一组题。A 只有问题。B 增加最近两条用户发言。C 再通过 BGE 取相似事实。D 把保留策略从 keep 改为 adaptive，使到期记录在检索前失效。E 对早期条件调用真实的工作记忆提取器，再把状态交给回答模型。各组都使用同一个短答提示。这个设计人为缩短上下文窗口以观察组件贡献，不能把 E 等同于整个网页系统。
 
 | 组别 | 严格匹配 | 资料和更正的目标字段召回 | 过期内容泄漏 | 早期限制匹配 |
 | --- | ---: | ---: | ---: | ---: |
@@ -26,7 +26,7 @@
 
 ## 3. 经过真实对话入口后
 
-[benchmark_chat.py](../benchmark_chat.py) 调用网页和本地模型之间的 webapp.chat。长期资料和历史由脚本预置，测最后一轮的路由、检索和回答。早期限制题使用模型从首句提取的状态，后续历史使用占位回复，未模拟每一次中间更新。时间与 token 从最后一次提问开始统计。
+[benchmark_chat.py](../experiments/benchmark_chat.py) 调用网页和本地模型之间的 webapp.chat。长期资料和历史由脚本预置，测最后一轮的路由、检索和回答。早期限制题使用模型从首句提取的状态，后续历史使用占位回复，未模拟每一次中间更新。时间与 token 从最后一次提问开始统计。
 
 | 分项 | 首轮 | 修正后 |
 | --- | ---: | ---: |
@@ -49,7 +49,7 @@
 
 例如，用户说“碰面地点定在文津桥”，隔一轮问“碰头位置你还有印象吗”，系统回答没有印象。还有两题分别漏掉了书友会暗号和旅行名称。三题都进入普通聊天分支。后续需要把不同措辞下的指代识别和新话题判断分开评估。
 
-[新问法脚本](../benchmark_unseen.py) · [完整输出](../bench/unseen.jsonl)
+[新问法脚本](../experiments/benchmark_unseen.py) · [完整输出](../bench/unseen.jsonl)
 
 ## 5. 提取和推荐
 
@@ -58,9 +58,9 @@
 
 ## 6. 补充实验
 
-- [遗忘策略回放](../experiment4_results.json)在模拟时钟下比较 54 条样例。固定期限命中 26 条，长期保留 32 条，纯衰减和自适应衰减各 44 条。自适应策略的漏记从 7 条降到 3 条，同时过时命中从 3 条增到 7 条。运行 experiment4.py 可重建[图表](../experiment4.svg)。
-- [反思实验](../reflection_results.json)比较同一批已检索资料下的回答。6 条正例的主题命中从 5 条变为 6 条，反例中未观察到新增错误推测。使用 experiment_reflection.py 复跑。
-- [多轮旧版](../layers_old.json)和[新版](../layers_new.json)按五个固定脚本记录每轮回复。旧版通过 2 个场景，新版 5 个。使用 experiment_layers.py old、experiment_layers.py new 和 compare_layers.py 依次运行。旧版保留在 experiments/context_v1，复用部分当前模块。这些记录来自此前的开发阶段，不同于本次短答消融。
+- [遗忘策略回放](../bench/experiment4_results.json)在模拟时钟下比较 54 条样例。固定期限命中 26 条，长期保留 32 条，纯衰减和自适应衰减各 44 条。自适应策略的漏记从 7 条降到 3 条，同时过时命中从 3 条增到 7 条。运行 `python -m experiments.experiment4` 可重建[图表](../bench/experiment4.svg)。
+- [反思实验](../bench/reflection_results.json)比较同一批已检索资料下的回答。6 条正例的主题命中从 5 条变为 6 条，反例中未观察到新增错误推测。使用 `python -m experiments.experiment_reflection` 复跑。
+- [多轮旧版](../bench/layers_old.json)和[新版](../bench/layers_new.json)按五个固定脚本记录每轮回复。旧版通过 2 个场景，新版 5 个。使用 `python -m experiments.experiment_layers old`、`python -m experiments.experiment_layers new` 和 `python -m experiments.compare_layers` 依次运行。旧版保留在 experiments/context_v1，复用部分当前模块。这些记录来自此前的开发阶段，不同于本次短答消融。
 
 ## 7. 如何复核
 

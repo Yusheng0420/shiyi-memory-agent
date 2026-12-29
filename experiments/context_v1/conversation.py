@@ -3,8 +3,8 @@ import json
 import re
 from urllib.request import Request, urlopen
 
-import config
-from reflection import reflect, revision, evidence
+from experiments.context_v1 import config
+from shiyi.reflection import reflect, revision, evidence
 
 MAX_TURNS = config.MAX_TURNS
 PROMPT_LIMIT = config.PROMPT_LIMIT  # leave room for chat framing and generation in 4096
@@ -153,7 +153,7 @@ def respond(mem, user, question, history, trace, model, *, reflection=True, save
     messages, kept = build_messages(recent, facts.items(), question, memories=trace.memories)
     ranks = []
     if advice:
-        from interests import ranking
+        from shiyi.interests import ranking
         ranks = ranking(mem,user)
         location,_ = model([dict(role="system",content="只判断用户希望的活动场地。出门活动按户外处理，宅家按室内处理，未指定则不限。只输出户外、室内、不限之一。"),
                             dict(role="user",content=question)],max_tokens=8)

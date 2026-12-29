@@ -5,7 +5,7 @@ import sys
 import time
 from urllib.request import urlopen
 
-import config
+from shiyi import config
 
 ROOT = config.ROOT
 
@@ -40,7 +40,7 @@ def start():
         else:
             raise SystemExit("千问服务启动超时。")
     try:
-        return subprocess.call([sys.executable, "-X", "utf8", "webapp.py", "--open"], cwd=ROOT)
+        return subprocess.call([sys.executable, "-X", "utf8", "-m", "shiyi.webapp", "--open"], cwd=ROOT)
     finally:
         if model and model.poll() is None:
             model.terminate()
