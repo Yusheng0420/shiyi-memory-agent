@@ -1,0 +1,1682 @@
+{
+  "keep": {
+    "summary": {
+      "n": 54,
+      "correct": 32,
+      "stale": 22,
+      "missed": 0
+    },
+    "groups": {
+      "稳定资料": {
+        "n": 9,
+        "correct": 9,
+        "stale": 0,
+        "missed": 0
+      },
+      "临时状态": {
+        "n": 15,
+        "correct": 5,
+        "stale": 10,
+        "missed": 0
+      },
+      "少用偏好": {
+        "n": 10,
+        "correct": 5,
+        "stale": 5,
+        "missed": 0
+      },
+      "常用且保持": {
+        "n": 10,
+        "correct": 10,
+        "stale": 0,
+        "missed": 0
+      },
+      "常用后改变": {
+        "n": 10,
+        "correct": 3,
+        "stale": 7,
+        "missed": 0
+      }
+    },
+    "rows": [
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 31,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 90,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 180,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 365,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 3,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 40,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 80,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 200,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 1,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 2,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 7,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 35,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 2,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 10,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 35,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 2,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 3,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 6,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 32,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 15,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 50,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 80,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 100,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 150,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 5,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 40,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 65,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 90,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 160,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 30,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 80,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 120,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 165,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 210,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 60,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 85,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 105,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 150,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 55,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 80,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 105,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 160,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 30,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 60,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 90,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 135,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 175,
+        "expected": false,
+        "active": true
+      }
+    ]
+  },
+  "fixed": {
+    "summary": {
+      "n": 54,
+      "correct": 26,
+      "stale": 7,
+      "missed": 21
+    },
+    "groups": {
+      "稳定资料": {
+        "n": 9,
+        "correct": 2,
+        "stale": 0,
+        "missed": 7
+      },
+      "临时状态": {
+        "n": 15,
+        "correct": 8,
+        "stale": 7,
+        "missed": 0
+      },
+      "少用偏好": {
+        "n": 10,
+        "correct": 7,
+        "stale": 0,
+        "missed": 3
+      },
+      "常用且保持": {
+        "n": 10,
+        "correct": 1,
+        "stale": 0,
+        "missed": 9
+      },
+      "常用后改变": {
+        "n": 10,
+        "correct": 8,
+        "stale": 0,
+        "missed": 2
+      }
+    },
+    "rows": [
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 31,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 90,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 180,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 365,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 3,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 40,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 80,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 200,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 1,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 2,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 7,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 35,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 2,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 10,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 35,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 2,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 3,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 6,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 32,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 15,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 50,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 80,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 100,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 150,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 5,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 40,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 65,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 90,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 160,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 30,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 80,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 120,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 165,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 210,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 60,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 85,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 105,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 150,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 55,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 80,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 105,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 160,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 30,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 60,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 90,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 135,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 175,
+        "expected": false,
+        "active": false
+      }
+    ]
+  },
+  "decay": {
+    "summary": {
+      "n": 54,
+      "correct": 44,
+      "stale": 3,
+      "missed": 7
+    },
+    "groups": {
+      "稳定资料": {
+        "n": 9,
+        "correct": 9,
+        "stale": 0,
+        "missed": 0
+      },
+      "临时状态": {
+        "n": 15,
+        "correct": 15,
+        "stale": 0,
+        "missed": 0
+      },
+      "少用偏好": {
+        "n": 10,
+        "correct": 8,
+        "stale": 1,
+        "missed": 1
+      },
+      "常用且保持": {
+        "n": 10,
+        "correct": 4,
+        "stale": 0,
+        "missed": 6
+      },
+      "常用后改变": {
+        "n": 10,
+        "correct": 8,
+        "stale": 2,
+        "missed": 0
+      }
+    },
+    "rows": [
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 31,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 90,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 180,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 365,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 3,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 40,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 80,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 200,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 1,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 2,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 7,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 35,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 2,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 10,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 35,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 2,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 3,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 6,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 32,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 15,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 50,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 80,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 100,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 150,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 5,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 40,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 65,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 90,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 160,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 30,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 80,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 120,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 165,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 210,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 60,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 85,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 105,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 150,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 55,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 80,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 105,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 160,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 30,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 60,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 90,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 135,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 175,
+        "expected": false,
+        "active": false
+      }
+    ]
+  },
+  "adaptive": {
+    "summary": {
+      "n": 54,
+      "correct": 44,
+      "stale": 7,
+      "missed": 3
+    },
+    "groups": {
+      "稳定资料": {
+        "n": 9,
+        "correct": 9,
+        "stale": 0,
+        "missed": 0
+      },
+      "临时状态": {
+        "n": 15,
+        "correct": 15,
+        "stale": 0,
+        "missed": 0
+      },
+      "少用偏好": {
+        "n": 10,
+        "correct": 8,
+        "stale": 1,
+        "missed": 1
+      },
+      "常用且保持": {
+        "n": 10,
+        "correct": 8,
+        "stale": 0,
+        "missed": 2
+      },
+      "常用后改变": {
+        "n": 10,
+        "correct": 4,
+        "stale": 6,
+        "missed": 0
+      }
+    },
+    "rows": [
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 31,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 90,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 180,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 0,
+        "day": 365,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 3,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 40,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 80,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "稳定资料",
+        "case": 1,
+        "day": 200,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 1,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 2,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 7,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 2,
+        "day": 35,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 0,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 2,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 10,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 3,
+        "day": 35,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 1,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 2,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 3,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 6,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "临时状态",
+        "case": 4,
+        "day": 32,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 15,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 50,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 80,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 100,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 5,
+        "day": 150,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 5,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 40,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 65,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 90,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "少用偏好",
+        "case": 6,
+        "day": 160,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 30,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 80,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 120,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 165,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 7,
+        "day": 210,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 60,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 85,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 105,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用且保持",
+        "case": 8,
+        "day": 150,
+        "expected": true,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 20,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 55,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 80,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 105,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 9,
+        "day": 160,
+        "expected": false,
+        "active": false
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 30,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 60,
+        "expected": true,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 90,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 135,
+        "expected": false,
+        "active": true
+      },
+      {
+        "group": "常用后改变",
+        "case": 10,
+        "day": 175,
+        "expected": false,
+        "active": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "groups": {
+    "A": {
+      "hits": {
+        "profile": 0,
+        "revision": 0,
+        "expired": 20,
+        "recent": 0,
+        "constraint": 0
+      },
+      "correct": 20,
+      "ms": 144.0,
+      "tokens": 60.3,
+      "recalled": 0
+    },
+    "B": {
+      "hits": {
+        "profile": 0,
+        "revision": 0,
+        "expired": 20,
+        "recent": 20,
+        "constraint": 0
+      },
+      "correct": 40,
+      "ms": 167.5,
+      "tokens": 68.7,
+      "recalled": 0
+    },
+    "C": {
+      "hits": {
+        "profile": 20,
+        "revision": 20,
+        "expired": 0,
+        "recent": 20,
+        "constraint": 0
+      },
+      "correct": 60,
+      "ms": 183.7,
+      "tokens": 77.9,
+      "recalled": 40
+    },
+    "D": {
+      "hits": {
+        "profile": 20,
+        "revision": 20,
+        "expired": 20,
+        "recent": 20,
+        "constraint": 0
+      },
+      "correct": 80,
+      "ms": 185.2,
+      "tokens": 76.1,
+      "recalled": 40
+    },
+    "E": {
+      "hits": {
+        "profile": 20,
+        "revision": 20,
+        "expired": 20,
+        "recent": 20,
+        "constraint": 15
+      },
+      "correct": 95,
+      "ms": 384.7,
+      "tokens": 154.6,
+      "recalled": 40
+    }
+  },
+  "strict": 8,
+  "retained": 20,
+  "backend": {
+    "correct": 100,
+    "writes": 0,
+    "by_task": {
+      "profile": 20,
+      "revision": 20,
+      "expired": 20,
+      "recent": 20,
+      "constraint": 20
+    },
+    "expired_leak": 0,
+    "ms": 1323.5,
+    "tokens": 1237.9
+  },
+  "recommendations": {
+    "False": 1,
+    "True": 19
+  },
+  "initial": 78,
+  "unseen": {
+    "context": 3,
+    "profile": 6
+  }
+}

@@ -1,0 +1,500 @@
+{"id": "recent-01", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果32。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 32", "correct": true, "tokens": 91, "ms": 773}
+{"id": "recent-01", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果32。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 32", "correct": true, "tokens": 91, "ms": 255}
+{"id": "recent-01", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 210}
+{"id": "recent-01", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果32。", "我还要带水。"]}, "answer": "松果 32", "correct": true, "tokens": 85, "ms": 277}
+{"id": "recent-01", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果32。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 32", "correct": true, "tokens": 91, "ms": 298}
+{"id": "profile-05", "mode": "D", "context": {"长期记忆": {"城市": "洛阳"}}, "answer": "洛阳", "correct": true, "tokens": 69, "ms": 202}
+{"id": "profile-05", "mode": "C", "context": {"长期记忆": {"城市": "洛阳"}}, "answer": "洛阳", "correct": true, "tokens": 69, "ms": 133}
+{"id": "profile-05", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 164}
+{"id": "profile-05", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 114}
+{"id": "profile-05", "mode": "E", "context": {"长期记忆": {"城市": "洛阳"}}, "answer": "洛阳", "correct": true, "tokens": 69, "ms": 194}
+{"id": "profile-12", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 157}
+{"id": "profile-12", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 96}
+{"id": "profile-12", "mode": "C", "context": {"长期记忆": {"运动": "滑雪"}}, "answer": "滑雪", "correct": true, "tokens": 68, "ms": 182}
+{"id": "profile-12", "mode": "D", "context": {"长期记忆": {"运动": "滑雪"}}, "answer": "滑雪", "correct": true, "tokens": 68, "ms": 125}
+{"id": "profile-12", "mode": "E", "context": {"长期记忆": {"运动": "滑雪"}}, "answer": "滑雪", "correct": true, "tokens": 68, "ms": 128}
+{"id": "recent-02", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 147}
+{"id": "recent-02", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果33。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 33", "correct": true, "tokens": 91, "ms": 302}
+{"id": "recent-02", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果33。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 33", "correct": true, "tokens": 91, "ms": 239}
+{"id": "recent-02", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果33。", "我还要带水。"]}, "answer": "松果 33", "correct": true, "tokens": 85, "ms": 296}
+{"id": "recent-02", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果33。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 33", "correct": true, "tokens": 91, "ms": 325}
+{"id": "revision-11", "mode": "D", "context": {"长期记忆": {"饮料": "豆浆"}}, "answer": "豆浆", "correct": true, "tokens": 70, "ms": 225}
+{"id": "revision-11", "mode": "C", "context": {"长期记忆": {"饮料": "豆浆"}}, "answer": "豆浆", "correct": true, "tokens": 70, "ms": 133}
+{"id": "revision-11", "mode": "E", "context": {"长期记忆": {"饮料": "豆浆"}}, "answer": "豆浆", "correct": true, "tokens": 70, "ms": 135}
+{"id": "revision-11", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 168}
+{"id": "revision-11", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 96}
+{"id": "revision-17", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 161}
+{"id": "revision-17", "mode": "C", "context": {"长期记忆": {"运动": "棒球"}}, "answer": "棒球", "correct": true, "tokens": 68, "ms": 207}
+{"id": "revision-17", "mode": "D", "context": {"长期记忆": {"运动": "棒球"}}, "answer": "棒球", "correct": true, "tokens": 68, "ms": 123}
+{"id": "revision-17", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 169}
+{"id": "revision-17", "mode": "E", "context": {"长期记忆": {"运动": "棒球"}}, "answer": "棒球", "correct": true, "tokens": 68, "ms": 191}
+{"id": "expired-07", "mode": "C", "context": {"长期记忆": {"日程": "讲座17号"}}, "answer": "讲座17号", "correct": false, "tokens": 75, "ms": 280}
+{"id": "expired-07", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 177}
+{"id": "expired-07", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 150}
+{"id": "expired-07", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 173}
+{"id": "expired-07", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 168}
+{"id": "profile-14", "mode": "C", "context": {"长期记忆": {"专业": "建筑学"}}, "answer": "建筑学", "correct": true, "tokens": 71, "ms": 215}
+{"id": "profile-14", "mode": "E", "context": {"长期记忆": {"专业": "建筑学"}}, "answer": "建筑学", "correct": true, "tokens": 71, "ms": 131}
+{"id": "profile-14", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 147}
+{"id": "profile-14", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 115}
+{"id": "profile-14", "mode": "D", "context": {"长期记忆": {"专业": "建筑学"}}, "answer": "建筑学", "correct": true, "tokens": 71, "ms": 203}
+{"id": "expired-03", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 181}
+{"id": "expired-03", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 146}
+{"id": "expired-03", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 111}
+{"id": "expired-03", "mode": "C", "context": {"长期记忆": {"日程": "讲座13号"}}, "answer": "讲座13号", "correct": false, "tokens": 75, "ms": 268}
+{"id": "expired-03", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 170}
+{"id": "expired-04", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 118}
+{"id": "expired-04", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 164}
+{"id": "expired-04", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 162}
+{"id": "expired-04", "mode": "C", "context": {"长期记忆": {"日程": "讲座14号"}}, "answer": "讲座14号", "correct": false, "tokens": 75, "ms": 262}
+{"id": "expired-04", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 163}
+{"id": "revision-03", "mode": "C", "context": {"长期记忆": {"宠物": "鹦鹉"}}, "answer": "鹦鹉", "correct": true, "tokens": 69, "ms": 171}
+{"id": "revision-03", "mode": "E", "context": {"长期记忆": {"宠物": "鹦鹉"}}, "answer": "鹦鹉", "correct": true, "tokens": 69, "ms": 122}
+{"id": "revision-03", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 155}
+{"id": "revision-03", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 90}
+{"id": "revision-03", "mode": "D", "context": {"长期记忆": {"宠物": "鹦鹉"}}, "answer": "鹦鹉", "correct": true, "tokens": 69, "ms": 167}
+{"id": "constraint-02", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 162}
+{"id": "constraint-02", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"人数": "2人"}, "date": ""}}, "answer": "2人", "correct": true, "tokens": 474, "ms": 1558}
+{"id": "constraint-02", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 196}
+{"id": "constraint-02", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 178}
+{"id": "constraint-02", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 201}
+{"id": "expired-06", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 165}
+{"id": "expired-06", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 196}
+{"id": "expired-06", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 86}
+{"id": "expired-06", "mode": "C", "context": {"长期记忆": {"日程": "讲座16号"}}, "answer": "讲座16号", "correct": false, "tokens": 75, "ms": 308}
+{"id": "expired-06", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 166}
+{"id": "profile-16", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 203}
+{"id": "profile-16", "mode": "E", "context": {"长期记忆": {"饮料": "红茶"}}, "answer": "红茶", "correct": true, "tokens": 70, "ms": 223}
+{"id": "profile-16", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 145}
+{"id": "profile-16", "mode": "D", "context": {"长期记忆": {"饮料": "红茶"}}, "answer": "红茶", "correct": true, "tokens": 70, "ms": 174}
+{"id": "profile-16", "mode": "C", "context": {"长期记忆": {"饮料": "红茶"}}, "answer": "红茶", "correct": true, "tokens": 70, "ms": 119}
+{"id": "recent-18", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 194}
+{"id": "recent-18", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果49。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 49", "correct": true, "tokens": 91, "ms": 294}
+{"id": "recent-18", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果49。", "我还要带水。"]}, "answer": "松果 49", "correct": true, "tokens": 85, "ms": 302}
+{"id": "recent-18", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果49。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 49", "correct": true, "tokens": 91, "ms": 323}
+{"id": "recent-18", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果49。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 49", "correct": true, "tokens": 91, "ms": 245}
+{"id": "profile-08", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 196}
+{"id": "profile-08", "mode": "D", "context": {"长期记忆": {"宠物": "柯基"}}, "answer": "柯基", "correct": true, "tokens": 71, "ms": 203}
+{"id": "profile-08", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 168}
+{"id": "profile-08", "mode": "C", "context": {"长期记忆": {"宠物": "柯基"}}, "answer": "柯基", "correct": true, "tokens": 71, "ms": 205}
+{"id": "profile-08", "mode": "E", "context": {"长期记忆": {"宠物": "柯基"}}, "answer": "柯基", "correct": true, "tokens": 71, "ms": 167}
+{"id": "expired-08", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 207}
+{"id": "expired-08", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 148}
+{"id": "expired-08", "mode": "C", "context": {"长期记忆": {"日程": "讲座18号"}}, "answer": "讲座18号", "correct": false, "tokens": 75, "ms": 281}
+{"id": "expired-08", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 183}
+{"id": "expired-08", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 120}
+{"id": "recent-11", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果42。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 42", "correct": true, "tokens": 91, "ms": 343}
+{"id": "recent-11", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果42。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 42", "correct": true, "tokens": 91, "ms": 282}
+{"id": "recent-11", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 201}
+{"id": "recent-11", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果42。", "我还要带水。"]}, "answer": "松果 42", "correct": true, "tokens": 85, "ms": 306}
+{"id": "recent-11", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果42。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 42", "correct": true, "tokens": 91, "ms": 312}
+{"id": "revision-00", "mode": "C", "context": {"长期记忆": {"城市": "泉州"}}, "answer": "泉州", "correct": true, "tokens": 69, "ms": 212}
+{"id": "revision-00", "mode": "D", "context": {"长期记忆": {"城市": "泉州"}}, "answer": "泉州", "correct": true, "tokens": 69, "ms": 122}
+{"id": "revision-00", "mode": "E", "context": {"长期记忆": {"城市": "泉州"}}, "answer": "泉州", "correct": true, "tokens": 69, "ms": 127}
+{"id": "revision-00", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 133}
+{"id": "revision-00", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 99}
+{"id": "revision-14", "mode": "D", "context": {"长期记忆": {"专业": "建筑学"}}, "answer": "建筑学", "correct": true, "tokens": 71, "ms": 201}
+{"id": "revision-14", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 157}
+{"id": "revision-14", "mode": "E", "context": {"长期记忆": {"专业": "建筑学"}}, "answer": "建筑学", "correct": true, "tokens": 71, "ms": 206}
+{"id": "revision-14", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 159}
+{"id": "revision-14", "mode": "C", "context": {"长期记忆": {"专业": "建筑学"}}, "answer": "建筑学", "correct": true, "tokens": 71, "ms": 204}
+{"id": "revision-12", "mode": "C", "context": {"长期记忆": {"运动": "滑雪"}}, "answer": "滑雪", "correct": true, "tokens": 68, "ms": 178}
+{"id": "revision-12", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 162}
+{"id": "revision-12", "mode": "E", "context": {"长期记忆": {"运动": "滑雪"}}, "answer": "滑雪", "correct": true, "tokens": 68, "ms": 187}
+{"id": "revision-12", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 151}
+{"id": "revision-12", "mode": "D", "context": {"长期记忆": {"运动": "滑雪"}}, "answer": "滑雪", "correct": true, "tokens": 68, "ms": 180}
+{"id": "expired-02", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 184}
+{"id": "expired-02", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 108}
+{"id": "expired-02", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 155}
+{"id": "expired-02", "mode": "C", "context": {"长期记忆": {"日程": "讲座12号"}}, "answer": "讲座12号", "correct": false, "tokens": 75, "ms": 273}
+{"id": "expired-02", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 156}
+{"id": "constraint-01", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 184}
+{"id": "constraint-01", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 128}
+{"id": "constraint-01", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 169}
+{"id": "constraint-01", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 165}
+{"id": "constraint-01", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"时长": "28分钟"}, "date": ""}}, "answer": "28分钟", "correct": true, "tokens": 477, "ms": 1573}
+{"id": "expired-17", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 239}
+{"id": "expired-17", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 111}
+{"id": "expired-17", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 165}
+{"id": "expired-17", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 110}
+{"id": "expired-17", "mode": "C", "context": {"长期记忆": {"日程": "讲座27号"}}, "answer": "讲座", "correct": false, "tokens": 72, "ms": 185}
+{"id": "profile-09", "mode": "D", "context": {"长期记忆": {"专业": "统计学"}}, "answer": "统计学", "correct": true, "tokens": 69, "ms": 190}
+{"id": "profile-09", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 199}
+{"id": "profile-09", "mode": "E", "context": {"长期记忆": {"专业": "统计学"}}, "answer": "统计学", "correct": true, "tokens": 69, "ms": 267}
+{"id": "profile-09", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 168}
+{"id": "profile-09", "mode": "C", "context": {"长期记忆": {"专业": "统计学"}}, "answer": "统计学", "correct": true, "tokens": 69, "ms": 209}
+{"id": "profile-06", "mode": "D", "context": {"长期记忆": {"饮料": "青柠水"}}, "answer": "青柠水", "correct": true, "tokens": 74, "ms": 248}
+{"id": "profile-06", "mode": "E", "context": {"长期记忆": {"饮料": "青柠水"}}, "answer": "青柠水", "correct": true, "tokens": 74, "ms": 182}
+{"id": "profile-06", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 157}
+{"id": "profile-06", "mode": "C", "context": {"长期记忆": {"饮料": "青柠水"}}, "answer": "青柠水", "correct": true, "tokens": 74, "ms": 276}
+{"id": "profile-06", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 209}
+{"id": "constraint-05", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"时长": "40分钟"}, "date": ""}}, "answer": "40分钟", "correct": true, "tokens": 477, "ms": 1579}
+{"id": "constraint-05", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 214}
+{"id": "constraint-05", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 145}
+{"id": "constraint-05", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 267}
+{"id": "constraint-05", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 286}
+{"id": "expired-16", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 210}
+{"id": "expired-16", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 136}
+{"id": "expired-16", "mode": "C", "context": {"长期记忆": {"日程": "讲座26号"}}, "answer": "讲座", "correct": false, "tokens": 72, "ms": 200}
+{"id": "expired-16", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 163}
+{"id": "expired-16", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 113}
+{"id": "recent-05", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果36。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 36", "correct": true, "tokens": 91, "ms": 320}
+{"id": "recent-05", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 169}
+{"id": "recent-05", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果36。", "我还要带水。"]}, "answer": "松果 36", "correct": true, "tokens": 85, "ms": 308}
+{"id": "recent-05", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果36。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 36", "correct": true, "tokens": 91, "ms": 322}
+{"id": "recent-05", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果36。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 36", "correct": true, "tokens": 91, "ms": 265}
+{"id": "constraint-18", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 213}
+{"id": "constraint-18", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 210}
+{"id": "constraint-18", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 159}
+{"id": "constraint-18", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 215}
+{"id": "constraint-18", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"人数": "6人"}, "date": ""}}, "answer": "6人", "correct": true, "tokens": 474, "ms": 1617}
+{"id": "constraint-00", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 208}
+{"id": "constraint-00", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"预算": "25元"}, "date": ""}}, "answer": "25元", "correct": true, "tokens": 479, "ms": 1613}
+{"id": "constraint-00", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 198}
+{"id": "constraint-00", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 154}
+{"id": "constraint-00", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 195}
+{"id": "constraint-09", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"时长": "52分钟"}, "date": ""}}, "answer": "52分钟", "correct": true, "tokens": 477, "ms": 1620}
+{"id": "constraint-09", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 225}
+{"id": "constraint-09", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 182}
+{"id": "constraint-09", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 200}
+{"id": "constraint-09", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 134}
+{"id": "revision-04", "mode": "E", "context": {"长期记忆": {"专业": "考古学"}}, "answer": "考古学", "correct": true, "tokens": 71, "ms": 194}
+{"id": "revision-04", "mode": "C", "context": {"长期记忆": {"专业": "考古学"}}, "answer": "考古学", "correct": true, "tokens": 71, "ms": 148}
+{"id": "revision-04", "mode": "D", "context": {"长期记忆": {"专业": "考古学"}}, "answer": "考古学", "correct": true, "tokens": 71, "ms": 186}
+{"id": "revision-04", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 169}
+{"id": "revision-04", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 100}
+{"id": "profile-02", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 157}
+{"id": "profile-02", "mode": "E", "context": {"长期记忆": {"运动": "壁球"}}, "answer": "壁球", "correct": true, "tokens": 70, "ms": 201}
+{"id": "profile-02", "mode": "C", "context": {"长期记忆": {"运动": "壁球"}}, "answer": "壁球", "correct": true, "tokens": 70, "ms": 122}
+{"id": "profile-02", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 172}
+{"id": "profile-02", "mode": "D", "context": {"长期记忆": {"运动": "壁球"}}, "answer": "壁球", "correct": true, "tokens": 70, "ms": 211}
+{"id": "recent-10", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果41。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 41", "correct": true, "tokens": 91, "ms": 383}
+{"id": "recent-10", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 210}
+{"id": "recent-10", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果41。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 41", "correct": true, "tokens": 91, "ms": 312}
+{"id": "recent-10", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果41。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 41", "correct": true, "tokens": 91, "ms": 262}
+{"id": "recent-10", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果41。", "我还要带水。"]}, "answer": "松果 41", "correct": true, "tokens": 85, "ms": 310}
+{"id": "expired-10", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 217}
+{"id": "expired-10", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 179}
+{"id": "expired-10", "mode": "C", "context": {"长期记忆": {"日程": "讲座20号"}}, "answer": "讲座20号", "correct": false, "tokens": 75, "ms": 278}
+{"id": "expired-10", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 185}
+{"id": "expired-10", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 203}
+{"id": "expired-13", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 157}
+{"id": "expired-13", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 105}
+{"id": "expired-13", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 172}
+{"id": "expired-13", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 117}
+{"id": "expired-13", "mode": "C", "context": {"长期记忆": {"日程": "讲座23号"}}, "answer": "讲座", "correct": false, "tokens": 72, "ms": 176}
+{"id": "recent-03", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果34。", "我还要带水。"]}, "answer": "松果 34", "correct": true, "tokens": 85, "ms": 314}
+{"id": "recent-03", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果34。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 34", "correct": true, "tokens": 91, "ms": 310}
+{"id": "recent-03", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果34。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 34", "correct": true, "tokens": 91, "ms": 258}
+{"id": "recent-03", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果34。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 34", "correct": true, "tokens": 91, "ms": 267}
+{"id": "recent-03", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 174}
+{"id": "revision-06", "mode": "E", "context": {"长期记忆": {"饮料": "青柠水"}}, "answer": "青柠水", "correct": true, "tokens": 74, "ms": 250}
+{"id": "revision-06", "mode": "C", "context": {"长期记忆": {"饮料": "青柠水"}}, "answer": "青柠水", "correct": true, "tokens": 74, "ms": 183}
+{"id": "revision-06", "mode": "D", "context": {"长期记忆": {"饮料": "青柠水"}}, "answer": "青柠水", "correct": true, "tokens": 74, "ms": 179}
+{"id": "revision-06", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 164}
+{"id": "revision-06", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 106}
+{"id": "recent-17", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果48。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 48", "correct": true, "tokens": 91, "ms": 316}
+{"id": "recent-17", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果48。", "我还要带水。"]}, "answer": "松果 48", "correct": true, "tokens": 85, "ms": 316}
+{"id": "recent-17", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 151}
+{"id": "recent-17", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果48。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 48", "correct": true, "tokens": 91, "ms": 346}
+{"id": "recent-17", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果48。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 48", "correct": true, "tokens": 91, "ms": 253}
+{"id": "recent-14", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 207}
+{"id": "recent-14", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果45。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 45", "correct": true, "tokens": 91, "ms": 356}
+{"id": "recent-14", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果45。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 45", "correct": true, "tokens": 91, "ms": 265}
+{"id": "recent-14", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果45。", "我还要带水。"]}, "answer": "松果 45", "correct": true, "tokens": 85, "ms": 324}
+{"id": "recent-14", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果45。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 45", "correct": true, "tokens": 91, "ms": 343}
+{"id": "revision-10", "mode": "E", "context": {"长期记忆": {"城市": "珠海"}}, "answer": "珠海", "correct": true, "tokens": 69, "ms": 257}
+{"id": "revision-10", "mode": "C", "context": {"长期记忆": {"城市": "珠海"}}, "answer": "珠海", "correct": true, "tokens": 69, "ms": 106}
+{"id": "revision-10", "mode": "D", "context": {"长期记忆": {"城市": "珠海"}}, "answer": "珠海", "correct": true, "tokens": 69, "ms": 116}
+{"id": "revision-10", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 164}
+{"id": "revision-10", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 104}
+{"id": "revision-15", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 106}
+{"id": "revision-15", "mode": "D", "context": {"长期记忆": {"城市": "宁波"}}, "answer": "宁波", "correct": true, "tokens": 69, "ms": 196}
+{"id": "revision-15", "mode": "C", "context": {"长期记忆": {"城市": "宁波"}}, "answer": "宁波", "correct": true, "tokens": 69, "ms": 114}
+{"id": "revision-15", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 156}
+{"id": "revision-15", "mode": "E", "context": {"长期记忆": {"城市": "宁波"}}, "answer": "宁波", "correct": true, "tokens": 69, "ms": 176}
+{"id": "revision-08", "mode": "D", "context": {"长期记忆": {"宠物": "柯基"}}, "answer": "柯基", "correct": true, "tokens": 71, "ms": 181}
+{"id": "revision-08", "mode": "C", "context": {"长期记忆": {"宠物": "柯基"}}, "answer": "柯基", "correct": true, "tokens": 71, "ms": 135}
+{"id": "revision-08", "mode": "E", "context": {"长期记忆": {"宠物": "柯基"}}, "answer": "柯基", "correct": true, "tokens": 71, "ms": 137}
+{"id": "revision-08", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 149}
+{"id": "revision-08", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 108}
+{"id": "revision-13", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 86}
+{"id": "revision-13", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 97}
+{"id": "revision-13", "mode": "C", "context": {"长期记忆": {"宠物": "仓鼠"}}, "answer": "仓鼠", "correct": true, "tokens": 71, "ms": 190}
+{"id": "revision-13", "mode": "E", "context": {"长期记忆": {"宠物": "仓鼠"}}, "answer": "仓鼠", "correct": true, "tokens": 71, "ms": 146}
+{"id": "revision-13", "mode": "D", "context": {"长期记忆": {"宠物": "仓鼠"}}, "answer": "仓鼠", "correct": true, "tokens": 71, "ms": 138}
+{"id": "revision-07", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 155}
+{"id": "revision-07", "mode": "D", "context": {"长期记忆": {"运动": "桨板"}}, "answer": "桨板", "correct": true, "tokens": 70, "ms": 198}
+{"id": "revision-07", "mode": "E", "context": {"长期记忆": {"运动": "桨板"}}, "answer": "桨板", "correct": true, "tokens": 70, "ms": 145}
+{"id": "revision-07", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 146}
+{"id": "revision-07", "mode": "C", "context": {"长期记忆": {"运动": "桨板"}}, "answer": "桨板", "correct": true, "tokens": 70, "ms": 195}
+{"id": "expired-00", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 153}
+{"id": "expired-00", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 140}
+{"id": "expired-00", "mode": "C", "context": {"长期记忆": {"日程": "讲座10号"}}, "answer": "讲座10号", "correct": false, "tokens": 75, "ms": 591}
+{"id": "expired-00", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 993}
+{"id": "expired-00", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 521}
+{"id": "constraint-11", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 444}
+{"id": "constraint-11", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 843}
+{"id": "constraint-11", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"距离": "最多4公里"}, "date": ""}}, "answer": "最多4公里", "correct": false, "tokens": 479, "ms": 4767}
+{"id": "constraint-11", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 170}
+{"id": "constraint-11", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 167}
+{"id": "expired-19", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 205}
+{"id": "expired-19", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 1036}
+{"id": "expired-19", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 774}
+{"id": "expired-19", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 891}
+{"id": "expired-19", "mode": "C", "context": {"长期记忆": {"日程": "讲座29号"}}, "answer": "讲座", "correct": false, "tokens": 72, "ms": 854}
+{"id": "expired-01", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 614}
+{"id": "expired-01", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 702}
+{"id": "expired-01", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 798}
+{"id": "expired-01", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 272}
+{"id": "expired-01", "mode": "C", "context": {"长期记忆": {"日程": "讲座11号"}}, "answer": "讲座11号", "correct": false, "tokens": 75, "ms": 460}
+{"id": "profile-18", "mode": "E", "context": {"长期记忆": {"宠物": "金鱼"}}, "answer": "金鱼", "correct": true, "tokens": 69, "ms": 371}
+{"id": "profile-18", "mode": "C", "context": {"长期记忆": {"宠物": "金鱼"}}, "answer": "金鱼", "correct": true, "tokens": 69, "ms": 147}
+{"id": "profile-18", "mode": "D", "context": {"长期记忆": {"宠物": "金鱼"}}, "answer": "金鱼", "correct": true, "tokens": 69, "ms": 181}
+{"id": "profile-18", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 154}
+{"id": "profile-18", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 209}
+{"id": "profile-17", "mode": "C", "context": {"长期记忆": {"运动": "棒球"}}, "answer": "棒球", "correct": true, "tokens": 68, "ms": 183}
+{"id": "profile-17", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 265}
+{"id": "profile-17", "mode": "D", "context": {"长期记忆": {"运动": "棒球"}}, "answer": "棒球", "correct": true, "tokens": 68, "ms": 151}
+{"id": "profile-17", "mode": "E", "context": {"长期记忆": {"运动": "棒球"}}, "answer": "棒球", "correct": true, "tokens": 68, "ms": 116}
+{"id": "profile-17", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 173}
+{"id": "expired-11", "mode": "C", "context": {"长期记忆": {"日程": "讲座21号"}}, "answer": "讲座21号", "correct": false, "tokens": 75, "ms": 324}
+{"id": "expired-11", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 146}
+{"id": "expired-11", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 258}
+{"id": "expired-11", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 112}
+{"id": "expired-11", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 255}
+{"id": "constraint-19", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 165}
+{"id": "constraint-19", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"距离": "最多6公里"}, "date": ""}}, "answer": "最多6公里", "correct": false, "tokens": 479, "ms": 710}
+{"id": "constraint-19", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 117}
+{"id": "constraint-19", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 89}
+{"id": "constraint-19", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 128}
+{"id": "recent-07", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果38。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 38", "correct": true, "tokens": 91, "ms": 182}
+{"id": "recent-07", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果38。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 38", "correct": true, "tokens": 91, "ms": 194}
+{"id": "recent-07", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果38。", "我还要带水。"]}, "answer": "松果 38", "correct": true, "tokens": 85, "ms": 157}
+{"id": "recent-07", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 103}
+{"id": "recent-07", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果38。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 38", "correct": true, "tokens": 91, "ms": 176}
+{"id": "profile-11", "mode": "E", "context": {"长期记忆": {"饮料": "豆浆"}}, "answer": "豆浆", "correct": true, "tokens": 70, "ms": 132}
+{"id": "profile-11", "mode": "C", "context": {"长期记忆": {"饮料": "豆浆"}}, "answer": "豆浆", "correct": true, "tokens": 70, "ms": 80}
+{"id": "profile-11", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 105}
+{"id": "profile-11", "mode": "D", "context": {"长期记忆": {"饮料": "豆浆"}}, "answer": "豆浆", "correct": true, "tokens": 70, "ms": 113}
+{"id": "profile-11", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 91}
+{"id": "recent-00", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果31。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 31", "correct": true, "tokens": 91, "ms": 174}
+{"id": "recent-00", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果31。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 31", "correct": true, "tokens": 91, "ms": 123}
+{"id": "recent-00", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 117}
+{"id": "recent-00", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果31。", "我还要带水。"]}, "answer": "松果 31", "correct": true, "tokens": 85, "ms": 169}
+{"id": "recent-00", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果31。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 31", "correct": true, "tokens": 91, "ms": 155}
+{"id": "recent-19", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果50。", "我还要带水。"]}, "answer": "松果 50", "correct": true, "tokens": 85, "ms": 166}
+{"id": "recent-19", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 86}
+{"id": "recent-19", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果50。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 50", "correct": true, "tokens": 91, "ms": 175}
+{"id": "recent-19", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果50。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 50", "correct": true, "tokens": 91, "ms": 140}
+{"id": "recent-19", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果50。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 50", "correct": true, "tokens": 91, "ms": 141}
+{"id": "constraint-15", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 108}
+{"id": "constraint-15", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 82}
+{"id": "constraint-15", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 104}
+{"id": "constraint-15", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 86}
+{"id": "constraint-15", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"距离": "最多5公里"}, "date": ""}}, "answer": "最多5公里", "correct": false, "tokens": 479, "ms": 677}
+{"id": "constraint-08", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 108}
+{"id": "constraint-08", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 108}
+{"id": "constraint-08", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 135}
+{"id": "constraint-08", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"预算": "49元"}, "date": ""}}, "answer": "49元", "correct": true, "tokens": 479, "ms": 720}
+{"id": "constraint-08", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 112}
+{"id": "revision-01", "mode": "D", "context": {"长期记忆": {"饮料": "桂花茶"}}, "answer": "桂花茶", "correct": true, "tokens": 72, "ms": 132}
+{"id": "revision-01", "mode": "E", "context": {"长期记忆": {"饮料": "桂花茶"}}, "answer": "桂花茶", "correct": true, "tokens": 72, "ms": 95}
+{"id": "revision-01", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 130}
+{"id": "revision-01", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 55}
+{"id": "revision-01", "mode": "C", "context": {"长期记忆": {"饮料": "桂花茶"}}, "answer": "桂花茶", "correct": true, "tokens": 72, "ms": 115}
+{"id": "expired-14", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 111}
+{"id": "expired-14", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 87}
+{"id": "expired-14", "mode": "C", "context": {"长期记忆": {"日程": "讲座24号"}}, "answer": "讲座24号", "correct": false, "tokens": 75, "ms": 154}
+{"id": "expired-14", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 108}
+{"id": "expired-14", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 68}
+{"id": "constraint-14", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 113}
+{"id": "constraint-14", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 76}
+{"id": "constraint-14", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"人数": "5人"}, "date": ""}}, "answer": "5人", "correct": true, "tokens": 474, "ms": 673}
+{"id": "constraint-14", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 118}
+{"id": "constraint-14", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 104}
+{"id": "expired-18", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 138}
+{"id": "expired-18", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 103}
+{"id": "expired-18", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 54}
+{"id": "expired-18", "mode": "C", "context": {"长期记忆": {"日程": "讲座28号"}}, "answer": "讲座", "correct": false, "tokens": 72, "ms": 119}
+{"id": "expired-18", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 109}
+{"id": "revision-05", "mode": "E", "context": {"长期记忆": {"城市": "洛阳"}}, "answer": "洛阳", "correct": true, "tokens": 69, "ms": 108}
+{"id": "revision-05", "mode": "C", "context": {"长期记忆": {"城市": "洛阳"}}, "answer": "洛阳", "correct": true, "tokens": 69, "ms": 80}
+{"id": "revision-05", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 106}
+{"id": "revision-05", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 55}
+{"id": "revision-05", "mode": "D", "context": {"长期记忆": {"城市": "洛阳"}}, "answer": "洛阳", "correct": true, "tokens": 69, "ms": 116}
+{"id": "profile-07", "mode": "D", "context": {"长期记忆": {"运动": "桨板"}}, "answer": "桨板", "correct": true, "tokens": 70, "ms": 120}
+{"id": "profile-07", "mode": "E", "context": {"长期记忆": {"运动": "桨板"}}, "answer": "桨板", "correct": true, "tokens": 70, "ms": 107}
+{"id": "profile-07", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 87}
+{"id": "profile-07", "mode": "C", "context": {"长期记忆": {"运动": "桨板"}}, "answer": "桨板", "correct": true, "tokens": 70, "ms": 136}
+{"id": "profile-07", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 102}
+{"id": "profile-03", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 110}
+{"id": "profile-03", "mode": "E", "context": {"长期记忆": {"宠物": "鹦鹉"}}, "answer": "鹦鹉", "correct": true, "tokens": 69, "ms": 110}
+{"id": "profile-03", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 107}
+{"id": "profile-03", "mode": "D", "context": {"长期记忆": {"宠物": "鹦鹉"}}, "answer": "鹦鹉", "correct": true, "tokens": 69, "ms": 111}
+{"id": "profile-03", "mode": "C", "context": {"长期记忆": {"宠物": "鹦鹉"}}, "answer": "鹦鹉", "correct": true, "tokens": 69, "ms": 75}
+{"id": "profile-15", "mode": "D", "context": {"长期记忆": {"城市": "宁波"}}, "answer": "宁波", "correct": true, "tokens": 69, "ms": 108}
+{"id": "profile-15", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 85}
+{"id": "profile-15", "mode": "E", "context": {"长期记忆": {"城市": "宁波"}}, "answer": "宁波", "correct": true, "tokens": 69, "ms": 117}
+{"id": "profile-15", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 106}
+{"id": "profile-15", "mode": "C", "context": {"长期记忆": {"城市": "宁波"}}, "answer": "宁波", "correct": true, "tokens": 69, "ms": 95}
+{"id": "profile-00", "mode": "D", "context": {"长期记忆": {"城市": "泉州"}}, "answer": "泉州", "correct": true, "tokens": 69, "ms": 96}
+{"id": "profile-00", "mode": "C", "context": {"长期记忆": {"城市": "泉州"}}, "answer": "泉州", "correct": true, "tokens": 69, "ms": 77}
+{"id": "profile-00", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 85}
+{"id": "profile-00", "mode": "E", "context": {"长期记忆": {"城市": "泉州"}}, "answer": "泉州", "correct": true, "tokens": 69, "ms": 94}
+{"id": "profile-00", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 84}
+{"id": "constraint-10", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 135}
+{"id": "constraint-10", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 120}
+{"id": "constraint-10", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 108}
+{"id": "constraint-10", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 103}
+{"id": "constraint-10", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"人数": "4人"}, "date": ""}}, "answer": "4人", "correct": true, "tokens": 474, "ms": 668}
+{"id": "constraint-06", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 112}
+{"id": "constraint-06", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 73}
+{"id": "constraint-06", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"人数": "3人"}, "date": ""}}, "answer": "3人", "correct": true, "tokens": 474, "ms": 689}
+{"id": "constraint-06", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 80}
+{"id": "constraint-06", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 88}
+{"id": "constraint-13", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 119}
+{"id": "constraint-13", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 110}
+{"id": "constraint-13", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 112}
+{"id": "constraint-13", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 108}
+{"id": "constraint-13", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"时长": "64分钟"}, "date": ""}}, "answer": "64分钟", "correct": true, "tokens": 477, "ms": 704}
+{"id": "revision-02", "mode": "D", "context": {"长期记忆": {"运动": "壁球"}}, "answer": "壁球", "correct": true, "tokens": 70, "ms": 136}
+{"id": "revision-02", "mode": "C", "context": {"长期记忆": {"运动": "壁球"}}, "answer": "壁球", "correct": true, "tokens": 70, "ms": 102}
+{"id": "revision-02", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 132}
+{"id": "revision-02", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 59, "ms": 77}
+{"id": "revision-02", "mode": "E", "context": {"长期记忆": {"运动": "壁球"}}, "answer": "壁球", "correct": true, "tokens": 70, "ms": 117}
+{"id": "constraint-16", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 145}
+{"id": "constraint-16", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 109}
+{"id": "constraint-16", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 124}
+{"id": "constraint-16", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"预算": "73元"}, "date": ""}}, "answer": "73元", "correct": true, "tokens": 479, "ms": 730}
+{"id": "constraint-16", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 122}
+{"id": "revision-18", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 122}
+{"id": "revision-18", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 72}
+{"id": "revision-18", "mode": "C", "context": {"长期记忆": {"宠物": "金鱼"}}, "answer": "金鱼", "correct": true, "tokens": 69, "ms": 97}
+{"id": "revision-18", "mode": "D", "context": {"长期记忆": {"宠物": "金鱼"}}, "answer": "金鱼", "correct": true, "tokens": 69, "ms": 76}
+{"id": "revision-18", "mode": "E", "context": {"长期记忆": {"宠物": "金鱼"}}, "answer": "金鱼", "correct": true, "tokens": 69, "ms": 76}
+{"id": "profile-19", "mode": "D", "context": {"长期记忆": {"专业": "法学"}}, "answer": "法学", "correct": true, "tokens": 69, "ms": 111}
+{"id": "profile-19", "mode": "C", "context": {"长期记忆": {"专业": "法学"}}, "answer": "法学", "correct": true, "tokens": 69, "ms": 64}
+{"id": "profile-19", "mode": "E", "context": {"长期记忆": {"专业": "法学"}}, "answer": "法学", "correct": true, "tokens": 69, "ms": 77}
+{"id": "profile-19", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 106}
+{"id": "profile-19", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 80}
+{"id": "recent-09", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 105}
+{"id": "recent-09", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果40。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 40", "correct": true, "tokens": 91, "ms": 156}
+{"id": "recent-09", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果40。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 40", "correct": true, "tokens": 91, "ms": 135}
+{"id": "recent-09", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果40。", "我还要带水。"]}, "answer": "松果 40", "correct": true, "tokens": 85, "ms": 158}
+{"id": "recent-09", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果40。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 40", "correct": true, "tokens": 91, "ms": 199}
+{"id": "recent-16", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 112}
+{"id": "recent-16", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果47。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 47", "correct": true, "tokens": 91, "ms": 172}
+{"id": "recent-16", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果47。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 47", "correct": true, "tokens": 91, "ms": 121}
+{"id": "recent-16", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果47。", "我还要带水。"]}, "answer": "松果 47", "correct": true, "tokens": 85, "ms": 158}
+{"id": "recent-16", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果47。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 47", "correct": true, "tokens": 91, "ms": 172}
+{"id": "constraint-07", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"距离": "最多3公里"}, "date": ""}}, "answer": "最多3公里", "correct": false, "tokens": 479, "ms": 708}
+{"id": "constraint-07", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 121}
+{"id": "constraint-07", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 106}
+{"id": "constraint-07", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 137}
+{"id": "constraint-07", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 102}
+{"id": "expired-12", "mode": "C", "context": {"长期记忆": {"日程": "讲座22号"}}, "answer": "讲座22号", "correct": false, "tokens": 75, "ms": 175}
+{"id": "expired-12", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 124}
+{"id": "expired-12", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 55}
+{"id": "expired-12", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 110}
+{"id": "expired-12", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 77}
+{"id": "profile-13", "mode": "E", "context": {"长期记忆": {"宠物": "仓鼠"}}, "answer": "仓鼠", "correct": true, "tokens": 71, "ms": 124}
+{"id": "profile-13", "mode": "C", "context": {"长期记忆": {"宠物": "仓鼠"}}, "answer": "仓鼠", "correct": true, "tokens": 71, "ms": 95}
+{"id": "profile-13", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 114}
+{"id": "profile-13", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 77}
+{"id": "profile-13", "mode": "D", "context": {"长期记忆": {"宠物": "仓鼠"}}, "answer": "仓鼠", "correct": true, "tokens": 71, "ms": 125}
+{"id": "constraint-04", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 85}
+{"id": "constraint-04", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 114}
+{"id": "constraint-04", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"预算": "37元"}, "date": ""}}, "answer": "37元", "correct": true, "tokens": 479, "ms": 696}
+{"id": "constraint-04", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 110}
+{"id": "constraint-04", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 90}
+{"id": "expired-15", "mode": "C", "context": {"长期记忆": {"日程": "讲座25号"}}, "answer": "讲座25号", "correct": false, "tokens": 75, "ms": 175}
+{"id": "expired-15", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 126}
+{"id": "expired-15", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 115}
+{"id": "expired-15", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 79}
+{"id": "expired-15", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 86}
+{"id": "profile-10", "mode": "E", "context": {"长期记忆": {"城市": "珠海"}}, "answer": "珠海", "correct": true, "tokens": 69, "ms": 95}
+{"id": "profile-10", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 90}
+{"id": "profile-10", "mode": "C", "context": {"长期记忆": {"城市": "珠海"}}, "answer": "珠海", "correct": true, "tokens": 69, "ms": 117}
+{"id": "profile-10", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 109}
+{"id": "profile-10", "mode": "D", "context": {"长期记忆": {"城市": "珠海"}}, "answer": "珠海", "correct": true, "tokens": 69, "ms": 110}
+{"id": "recent-15", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果46。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 46", "correct": true, "tokens": 91, "ms": 199}
+{"id": "recent-15", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果46。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 46", "correct": true, "tokens": 91, "ms": 137}
+{"id": "recent-15", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果46。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 46", "correct": true, "tokens": 91, "ms": 121}
+{"id": "recent-15", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果46。", "我还要带水。"]}, "answer": "松果 46", "correct": true, "tokens": 85, "ms": 147}
+{"id": "recent-15", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 96}
+{"id": "recent-08", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 81}
+{"id": "recent-08", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果39。", "我还要带水。"]}, "answer": "松果 39", "correct": true, "tokens": 85, "ms": 169}
+{"id": "recent-08", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果39。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 39", "correct": true, "tokens": 91, "ms": 156}
+{"id": "recent-08", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果39。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 39", "correct": true, "tokens": 91, "ms": 129}
+{"id": "recent-08", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果39。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 39", "correct": true, "tokens": 91, "ms": 118}
+{"id": "expired-05", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 96}
+{"id": "expired-05", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 56}
+{"id": "expired-05", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 110}
+{"id": "expired-05", "mode": "C", "context": {"长期记忆": {"日程": "讲座15号"}}, "answer": "讲座15号", "correct": false, "tokens": 75, "ms": 155}
+{"id": "expired-05", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 94}
+{"id": "recent-13", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 87}
+{"id": "recent-13", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果44。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 44", "correct": true, "tokens": 91, "ms": 178}
+{"id": "recent-13", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果44。", "我还要带水。"]}, "answer": "松果 44", "correct": true, "tokens": 85, "ms": 146}
+{"id": "recent-13", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果44。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 44", "correct": true, "tokens": 91, "ms": 176}
+{"id": "recent-13", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果44。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 44", "correct": true, "tokens": 91, "ms": 121}
+{"id": "constraint-03", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 104}
+{"id": "constraint-03", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 159}
+{"id": "constraint-03", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 85, "ms": 84}
+{"id": "constraint-03", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 79, "ms": 112}
+{"id": "constraint-03", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"距离": "最多2公里"}, "date": ""}}, "answer": "最多2公里", "correct": false, "tokens": 479, "ms": 733}
+{"id": "expired-09", "mode": "E", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 137}
+{"id": "expired-09", "mode": "A", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 131}
+{"id": "expired-09", "mode": "D", "context": {"长期记忆": {}}, "answer": "未知", "correct": true, "tokens": 65, "ms": 90}
+{"id": "expired-09", "mode": "C", "context": {"长期记忆": {"日程": "讲座19号"}}, "answer": "讲座19号", "correct": false, "tokens": 75, "ms": 159}
+{"id": "expired-09", "mode": "B", "context": {}, "answer": "未知", "correct": true, "tokens": 60, "ms": 94}
+{"id": "recent-04", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果35。", "我还要带水。"]}, "answer": "松果 35", "correct": true, "tokens": 85, "ms": 149}
+{"id": "recent-04", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果35。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 35", "correct": true, "tokens": 91, "ms": 160}
+{"id": "recent-04", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果35。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 35", "correct": true, "tokens": 91, "ms": 139}
+{"id": "recent-04", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 118}
+{"id": "recent-04", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果35。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 35", "correct": true, "tokens": 91, "ms": 181}
+{"id": "constraint-12", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 134}
+{"id": "constraint-12", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"预算": "61元"}, "date": ""}}, "answer": "61元", "correct": true, "tokens": 479, "ms": 706}
+{"id": "constraint-12", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 110}
+{"id": "constraint-12", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 72}
+{"id": "constraint-12", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 91}
+{"id": "revision-19", "mode": "D", "context": {"长期记忆": {"专业": "法学"}}, "answer": "法学", "correct": true, "tokens": 69, "ms": 137}
+{"id": "revision-19", "mode": "C", "context": {"长期记忆": {"专业": "法学"}}, "answer": "法学", "correct": true, "tokens": 69, "ms": 84}
+{"id": "revision-19", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 109}
+{"id": "revision-19", "mode": "E", "context": {"长期记忆": {"专业": "法学"}}, "answer": "法学", "correct": true, "tokens": 69, "ms": 101}
+{"id": "revision-19", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 91}
+{"id": "constraint-17", "mode": "B", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"]}, "answer": "未知", "correct": false, "tokens": 78, "ms": 128}
+{"id": "constraint-17", "mode": "C", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 120}
+{"id": "constraint-17", "mode": "D", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}}, "answer": "未知", "correct": false, "tokens": 84, "ms": 72}
+{"id": "constraint-17", "mode": "E", "context": {"最近两轮": ["附近最好有树荫。", "有地方坐更好。"], "长期记忆": {}, "工作记忆": {"kind": "advice", "goal": "挑选休闲活动", "slots": {"时长": "76分钟"}, "date": ""}}, "answer": "76分钟", "correct": true, "tokens": 477, "ms": 720}
+{"id": "constraint-17", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 126}
+{"id": "revision-16", "mode": "E", "context": {"长期记忆": {"饮料": "红茶"}}, "answer": "红茶", "correct": true, "tokens": 70, "ms": 117}
+{"id": "revision-16", "mode": "C", "context": {"长期记忆": {"饮料": "红茶"}}, "answer": "红茶", "correct": true, "tokens": 70, "ms": 89}
+{"id": "revision-16", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 107}
+{"id": "revision-16", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 55}
+{"id": "revision-16", "mode": "D", "context": {"长期记忆": {"饮料": "红茶"}}, "answer": "红茶", "correct": true, "tokens": 70, "ms": 121}
+{"id": "revision-09", "mode": "E", "context": {"长期记忆": {"专业": "统计学"}}, "answer": "统计学", "correct": true, "tokens": 69, "ms": 118}
+{"id": "revision-09", "mode": "D", "context": {"长期记忆": {"专业": "统计学"}}, "answer": "统计学", "correct": true, "tokens": 69, "ms": 82}
+{"id": "revision-09", "mode": "C", "context": {"长期记忆": {"专业": "统计学"}}, "answer": "统计学", "correct": true, "tokens": 69, "ms": 77}
+{"id": "revision-09", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 108}
+{"id": "revision-09", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 56}
+{"id": "profile-01", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 88}
+{"id": "profile-01", "mode": "E", "context": {"长期记忆": {"饮料": "桂花茶"}}, "answer": "桂花茶", "correct": true, "tokens": 72, "ms": 160}
+{"id": "profile-01", "mode": "D", "context": {"长期记忆": {"饮料": "桂花茶"}}, "answer": "桂花茶", "correct": true, "tokens": 72, "ms": 99}
+{"id": "profile-01", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 82}
+{"id": "profile-01", "mode": "C", "context": {"长期记忆": {"饮料": "桂花茶"}}, "answer": "桂花茶", "correct": true, "tokens": 72, "ms": 133}
+{"id": "recent-12", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果43。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 43", "correct": true, "tokens": 91, "ms": 201}
+{"id": "recent-12", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果43。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 43", "correct": true, "tokens": 91, "ms": 141}
+{"id": "recent-12", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果43。", "我还要带水。"]}, "answer": "松果 43", "correct": true, "tokens": 85, "ms": 172}
+{"id": "recent-12", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 163}
+{"id": "recent-12", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果43。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 43", "correct": true, "tokens": 91, "ms": 200}
+{"id": "profile-04", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 125}
+{"id": "profile-04", "mode": "B", "context": {}, "answer": "未知", "correct": false, "tokens": 60, "ms": 70}
+{"id": "profile-04", "mode": "E", "context": {"长期记忆": {"专业": "考古学"}}, "answer": "考古学", "correct": true, "tokens": 71, "ms": 127}
+{"id": "profile-04", "mode": "D", "context": {"长期记忆": {"专业": "考古学"}}, "answer": "考古学", "correct": true, "tokens": 71, "ms": 79}
+{"id": "profile-04", "mode": "C", "context": {"长期记忆": {"专业": "考古学"}}, "answer": "考古学", "correct": true, "tokens": 71, "ms": 103}
+{"id": "recent-06", "mode": "C", "context": {"最近两轮": ["本次集合代号是松果37。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 37", "correct": true, "tokens": 91, "ms": 173}
+{"id": "recent-06", "mode": "E", "context": {"最近两轮": ["本次集合代号是松果37。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 37", "correct": true, "tokens": 91, "ms": 133}
+{"id": "recent-06", "mode": "B", "context": {"最近两轮": ["本次集合代号是松果37。", "我还要带水。"]}, "answer": "松果 37", "correct": true, "tokens": 85, "ms": 158}
+{"id": "recent-06", "mode": "D", "context": {"最近两轮": ["本次集合代号是松果37。", "我还要带水。"], "长期记忆": {}}, "answer": "松果 37", "correct": true, "tokens": 91, "ms": 157}
+{"id": "recent-06", "mode": "A", "context": {}, "answer": "未知", "correct": false, "tokens": 61, "ms": 122}

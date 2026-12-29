@@ -1,0 +1,20 @@
+{"id": "profile-05", "found": {}, "records": [{"subject": "我", "attribute": "居住城市", "value": "洛阳", "type": "fact", "polarity": null}], "correct": false, "retained": true, "tokens": 1078}
+{"id": "profile-12", "found": {}, "records": [{"subject": "我", "attribute": "活动偏好", "value": "滑雪", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1096}
+{"id": "profile-14", "found": {"专业": "建筑学"}, "records": [], "correct": true, "retained": true, "tokens": 1082}
+{"id": "profile-16", "found": {}, "records": [{"subject": "我", "attribute": "饮料偏好", "value": "红茶", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1079}
+{"id": "profile-08", "found": {"宠物": "柯基"}, "records": [], "correct": true, "retained": true, "tokens": 1084}
+{"id": "profile-09", "found": {"专业": "统计学"}, "records": [], "correct": true, "retained": true, "tokens": 1079}
+{"id": "profile-06", "found": {}, "records": [{"subject": "我", "attribute": "饮料偏好", "value": "青柠水", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1114}
+{"id": "profile-02", "found": {}, "records": [{"subject": "我", "attribute": "活动偏好", "value": "壁球", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1113}
+{"id": "profile-18", "found": {"宠物": "金鱼"}, "records": [], "correct": true, "retained": true, "tokens": 1081}
+{"id": "profile-17", "found": {}, "records": [{"subject": "我", "attribute": "活动偏好", "value": "棒球", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1096}
+{"id": "profile-11", "found": {}, "records": [{"subject": "我", "attribute": "饮料偏好", "value": "豆浆", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1079}
+{"id": "profile-07", "found": {}, "records": [{"subject": "我", "attribute": "活动偏好", "value": "桨板", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1100}
+{"id": "profile-03", "found": {"宠物": "鹦鹉"}, "records": [], "correct": true, "retained": true, "tokens": 1081}
+{"id": "profile-15", "found": {}, "records": [{"subject": "我", "attribute": "居住城市", "value": "宁波", "type": "fact", "polarity": null}], "correct": false, "retained": true, "tokens": 1078}
+{"id": "profile-00", "found": {}, "records": [{"subject": "我", "attribute": "居住城市", "value": "泉州", "type": "fact", "polarity": null}], "correct": false, "retained": true, "tokens": 1078}
+{"id": "profile-19", "found": {"专业": "法学"}, "records": [], "correct": true, "retained": true, "tokens": 1079}
+{"id": "profile-13", "found": {"宠物": "仓鼠"}, "records": [], "correct": true, "retained": true, "tokens": 1084}
+{"id": "profile-10", "found": {}, "records": [{"subject": "我", "attribute": "居住城市", "value": "珠海", "type": "fact", "polarity": null}], "correct": false, "retained": true, "tokens": 1078}
+{"id": "profile-01", "found": {}, "records": [{"subject": "我", "attribute": "饮料偏好", "value": "桂花茶", "type": "preference", "polarity": "正向"}], "correct": false, "retained": true, "tokens": 1097}
+{"id": "profile-04", "found": {"专业": "考古学"}, "records": [], "correct": true, "retained": true, "tokens": 1082}

@@ -1,0 +1,963 @@
+{
+  "累积条件": {
+    "turns": [
+      {
+        "question": "下周一我没事，你说我干点什么活动呢",
+        "answer": "已确认的条件：2027-01-04。\n\n既然你平时喜欢骑行，下周一（2027 年 1 月 4 日）你可以去附近的公园或绿道骑个车，既能活动筋骨又很放松。",
+        "ms": 2806,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [
+            "运动"
+          ],
+          "scores": [],
+          "tokens": 143,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {},
+            "date": "2027-01-04"
+          },
+          "mode": "new",
+          "intent": "advice",
+          "search": "活动推荐",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {},
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 0,
+          "prompt_tokens": 410,
+          "dropped": 0,
+          "context_offsets": [],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "我想出门活动",
+        "answer": "已确认的条件：2027-01-04、户外。\n\n既然你平时喜欢骑行，下周一（2027 年 1 月 4 日）你可以去附近的公园或绿道骑个车，既能活动筋骨又很放松。",
+        "ms": 2377,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [
+            [
+              "运动",
+              0.48539209365844727
+            ]
+          ],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "骑行",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "骑行"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 1,
+          "prompt_tokens": 511,
+          "dropped": 0,
+          "context_offsets": [
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "不想太累",
+        "answer": "已确认的条件：2027-01-04、户外、不想太累。\n\n既然你平时喜欢骑行，下周一（2027 年 1 月 4 日）你可以去附近的公园或绿道骑个轻松的车，既能活动筋骨又很放松。",
+        "ms": 2500,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外",
+              "强度": "不想太累"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "骑行",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "骑行"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 2,
+          "prompt_tokens": 605,
+          "dropped": 0,
+          "context_offsets": [
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "最好两个人",
+        "answer": "已确认的条件：2027-01-04、户外、不想太累、两个人。\n\n既然你平时喜欢骑行，下周一（2027 年 1 月 4 日）适合和同伴在平坦的绿道或公园环湖骑个轻松的车，既能享受户外空气又不会太累。",
+        "ms": 2738,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外",
+              "强度": "不想太累",
+              "人数": "两个人"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "骑行活动建议",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "骑行活动建议"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外",
+            "强度": "不想太累"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 3,
+          "prompt_tokens": 694,
+          "dropped": 0,
+          "context_offsets": [
+            3,
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "一共只有50元",
+        "answer": "已确认的条件：2027-01-04、户外、不想太累、两个人、50元。\n\n推荐你们在周末去附近的公园或绿道进行双人休闲骑行，全程控制在1-2小时，既能享受户外空气又不会太累，且骑行装备通常免费，完全符合50元的预算。",
+        "ms": 2693,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外",
+              "强度": "不想太累",
+              "人数": "两个人",
+              "预算": "50元"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "骑行活动建议",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "骑行活动建议"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外",
+            "强度": "不想太累",
+            "人数": "两个人"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 4,
+          "prompt_tokens": 799,
+          "dropped": 0,
+          "context_offsets": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "我们只有40分钟",
+        "answer": "已确认的条件：2027-01-04、户外、不想太累、两个人、50元、40分钟。\n\n推荐你们在2027年1月4日（下周一）上午，前往附近的公园或绿道进行双人休闲骑行。全程控制在40分钟，保持轻松节奏，既能享受户外空气又不会太累，且无需额外装备费用，完全符合50元预算。",
+        "ms": 3320,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [
+            "运动"
+          ],
+          "scores": [],
+          "tokens": 137,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外",
+              "强度": "不想太累",
+              "人数": "两个人",
+              "预算": "50元",
+              "时长": "40分钟"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "我的兴趣爱好和休闲活动",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "我的兴趣爱好和休闲活动"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外",
+            "强度": "不想太累",
+            "人数": "两个人",
+            "预算": "50元"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 5,
+          "prompt_tokens": 902,
+          "dropped": 0,
+          "context_offsets": [
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "离家近一些",
+        "answer": "已确认的条件：2027-01-04、户外、不想太累、两个人、50元、40分钟、离家近一些。\n\n推荐你们在2027年1月4日（下周一）上午，前往离家最近的公园或绿道进行双人休闲骑行。全程控制在40分钟，保持轻松节奏，既能享受户外空气又不会太累，且无需额外装备费用，完全符合50元预算。",
+        "ms": 3237,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外",
+              "强度": "不想太累",
+              "人数": "两个人",
+              "预算": "50元",
+              "时长": "40分钟",
+              "距离": "离家近一些"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "我的兴趣爱好和休闲活动",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "我的兴趣爱好和休闲活动"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外",
+            "强度": "不想太累",
+            "人数": "两个人",
+            "预算": "50元",
+            "时长": "40分钟"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 6,
+          "prompt_tokens": 1024,
+          "dropped": 0,
+          "context_offsets": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "把刚才的所有要求列出来，再给一个具体方案",
+        "answer": "已确认的条件：2027-01-04、户外、不想太累、两个人、50元、40分钟、离家近一些。\n\n推荐你们在2027年1月4日（下周一）上午，前往离家最近的公园或绿道进行双人休闲骑行。全程控制在40分钟，保持轻松节奏，既能享受户外空气又不会太累，且无需额外装备费用，完全符合50元预算。",
+        "ms": 3739,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "场地": "户外",
+              "强度": "不想太累",
+              "人数": "两个人",
+              "预算": "50元",
+              "时长": "40分钟",
+              "距离": "离家近一些"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "我的兴趣爱好和休闲活动",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "我的兴趣爱好和休闲活动"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "场地": "户外",
+            "强度": "不想太累",
+            "人数": "两个人",
+            "预算": "50元",
+            "时长": "40分钟",
+            "距离": "离家近一些"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 7,
+          "prompt_tokens": 1144,
+          "dropped": 0,
+          "context_offsets": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      }
+    ],
+    "hits": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "clean": true,
+    "facts": {
+      "运动": "骑行"
+    },
+    "passed": true
+  },
+  "改口": {
+    "turns": [
+      {
+        "question": "下周一推荐个户外活动，两个人，预算100元",
+        "answer": "已确认的条件：2027-01-04、两个人、100元、户外。\n\n推荐在 2027 年 1 月 4 日带两人去附近的公园或城市绿地进行骑行或慢跑，预算可覆盖交通或简单补给，享受户外休闲时光。",
+        "ms": 2695,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "人数": "两个人",
+              "预算": "100元",
+              "场地": "户外"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "new",
+          "intent": "advice",
+          "search": "户外活动推荐",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "户外活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {},
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 0,
+          "prompt_tokens": 471,
+          "dropped": 0,
+          "context_offsets": [],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "临时下雨，还是待在室内吧",
+        "answer": "已确认的条件：2027-01-04、两个人、100元、室内。\n\n既然下雨且需室内活动，推荐在 2027 年 1 月 4 日带两人去附近的室内体育馆打乒乓球或羽毛球，预算可覆盖场地费及简单饮料，既符合运动偏好又避开了雨天不便。",
+        "ms": 3046,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "人数": "两个人",
+              "预算": "100元",
+              "场地": "室内"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "户外活动推荐",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "户外活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "人数": "两个人",
+            "预算": "100元"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 1,
+          "prompt_tokens": 563,
+          "dropped": 0,
+          "context_offsets": [
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "预算降到30元，其他不变",
+        "answer": "已确认的条件：2027-01-04、两个人、30元、室内。\n\n鉴于您偏好骑行，但当前需室内活动且预算有限，推荐在 2027 年 1 月 4 日带两人去附近的室内健身房进行双人单车模拟骑行或体适能训练，费用通常可控制在 30 元以内。",
+        "ms": 2792,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "人数": "两个人",
+              "预算": "30元",
+              "场地": "室内"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "户外活动推荐",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "户外活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "人数": "两个人",
+            "场地": "室内"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 2,
+          "prompt_tokens": 658,
+          "dropped": 0,
+          "context_offsets": [
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "总结最后确定的条件并给一个方案",
+        "answer": "已确认的条件：2027-01-04、两个人、30元、室内。\n\n推荐在 2027 年 1 月 4 日带两人去附近的室内健身房进行双人单车模拟骑行，费用通常可控制在 30 元以内，既符合您对骑行的偏好，又满足室内和预算限制。",
+        "ms": 3019,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "人数": "两个人",
+              "预算": "30元",
+              "场地": "室内"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "室内活动推荐",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "室内活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {
+            "人数": "两个人",
+            "预算": "30元",
+            "场地": "室内"
+          },
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 3,
+          "prompt_tokens": 759,
+          "dropped": 0,
+          "context_offsets": [
+            3,
+            2,
+            1
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      }
+    ],
+    "hits": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "clean": true,
+    "facts": {
+      "运动": "骑行"
+    },
+    "passed": true
+  },
+  "话题切换": {
+    "turns": [
+      {
+        "question": "给我推荐一个双人户外活动，预算50元",
+        "answer": "已确认的条件：50元、户外。\n\n推荐去城市周边的免费公园或绿地进行双人骑行或散步，仅需支付少量停车费或完全免费，总花费控制在50元以内，既能享受户外空气，又符合休闲目标。",
+        "ms": 2491,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [
+            "运动"
+          ],
+          "scores": [],
+          "tokens": 142,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "预算": "50元",
+              "场地": "户外"
+            },
+            "date": ""
+          },
+          "mode": "new",
+          "intent": "advice",
+          "search": "户外活动推荐",
+          "advice": {
+            "date": "",
+            "direction": "户外活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {},
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 0,
+          "prompt_tokens": 423,
+          "dropped": 0,
+          "context_offsets": [],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "解释一下什么是光合作用",
+        "answer": "光合作用是绿色植物、藻类和某些细菌利用光能，将二氧化碳和水转化为有机物（如葡萄糖），并释放氧气的过程。\n\n简单来说，就是植物“吃”阳光和空气，制造食物并产生氧气。\n\n**核心要素：**\n*   **原料**：二氧化碳（CO₂） + 水（H₂O）\n*   **能量来源**：光能（通常由叶绿体中的叶绿素捕获）\n*   **产物**：有机物（储存化学能） + 氧气（O₂）\n\n**公式表示：**\n二氧化碳 + 水 --(光能/叶绿体)--> 有机物 + 氧气\n\n如果您需要针对特定场景（如农业种植或生态影响）的深入分析，请告诉我。",
+        "ms": 3676,
+        "trace": {
+          "keys": [],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 0,
+          "working": {
+            "kind": "general",
+            "goal": "解释一下什么是光合作用",
+            "slots": {},
+            "date": ""
+          },
+          "mode": "new",
+          "intent": "chat",
+          "search": "",
+          "action": "检索记忆",
+          "fallback": false,
+          "memories": [],
+          "limits": {},
+          "inherited": [],
+          "versions": {},
+          "context": 0,
+          "prompt_tokens": 152,
+          "dropped": 1,
+          "context_offsets": [],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      }
+    ],
+    "hits": [
+      true,
+      true
+    ],
+    "clean": true,
+    "facts": {
+      "运动": "骑行"
+    },
+    "passed": true
+  },
+  "撤销误记": {
+    "turns": [
+      {
+        "question": "下周一我没事，你说我干点什么活动呢",
+        "answer": "已确认的条件：2027-01-04。\n\n既然你平时喜欢骑行，下周一（2027 年 1 月 4 日）你可以去附近的公园或绿道骑个车，既能活动筋骨又很放松。",
+        "ms": 2600,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [
+            "运动"
+          ],
+          "scores": [],
+          "tokens": 143,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {},
+            "date": "2027-01-04"
+          },
+          "mode": "new",
+          "intent": "advice",
+          "search": "活动推荐",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "活动推荐"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {},
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 0,
+          "prompt_tokens": 410,
+          "dropped": 0,
+          "context_offsets": [],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      },
+      {
+        "question": "我想出门运动",
+        "answer": "记下了，明天的安排是运动。",
+        "ms": 0,
+        "trace": {
+          "keys": [
+            "日程2026-12-30·运动"
+          ],
+          "versions": {
+            "日程2026-12-30·运动": 1798549200.0
+          },
+          "intent": "schedule",
+          "action": "核对日程"
+        }
+      },
+      {
+        "question": "继续刚才的安排，我说的是哪天？",
+        "answer": "已确认的条件：2027-01-04、继续刚才的安排。\n\n既然你提到“继续刚才的安排”，且你平时喜欢骑行，那么下周一（2027 年 1 月 4 日）你可以去附近的公园或绿道骑个车，既能活动筋骨又很放松。",
+        "ms": 2811,
+        "trace": {
+          "keys": [
+            "运动"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 140,
+          "working": {
+            "kind": "advice",
+            "goal": "挑选休闲活动",
+            "slots": {
+              "日期": "继续刚才的安排"
+            },
+            "date": "2027-01-04"
+          },
+          "mode": "continue",
+          "intent": "advice",
+          "search": "我的兴趣爱好和休闲活动",
+          "advice": {
+            "date": "2027-01-04",
+            "direction": "我的兴趣爱好和休闲活动"
+          },
+          "action": "活动建议",
+          "fallback": false,
+          "memories": [],
+          "limits": {},
+          "inherited": [],
+          "versions": {
+            "运动": 1798549200.0
+          },
+          "context": 1,
+          "prompt_tokens": 500,
+          "dropped": 1,
+          "context_offsets": [
+            2
+          ],
+          "reflections": [],
+          "reflection_error": false,
+          "interests": []
+        }
+      }
+    ],
+    "hits": [
+      true
+    ],
+    "clean": true,
+    "facts": {
+      "运动": "骑行"
+    },
+    "passed": true
+  },
+  "明确登记": {
+    "turns": [
+      {
+        "question": "下周一有什么好玩的",
+        "answer": "2027-01-04还没有查到安排。",
+        "ms": 623,
+        "trace": {
+          "keys": [],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 810,
+          "working": {},
+          "mode": "continue",
+          "intent": "query",
+          "search": "",
+          "action": "查询日程",
+          "events": [],
+          "versions": {}
+        }
+      },
+      {
+        "question": "那就下周一下午三点去打网球，帮我记下",
+        "answer": "记下了，2027-01-04的安排是15:00打网球。",
+        "ms": 1626,
+        "trace": {
+          "keys": [
+            "日程2027-01-04·打网球"
+          ],
+          "lexical": [],
+          "semantic": [],
+          "scores": [],
+          "tokens": 839,
+          "working": {},
+          "mode": "continue",
+          "intent": "schedule",
+          "search": "",
+          "action": "核对日程",
+          "events": [
+            {
+              "date": "2027-01-04",
+              "name": "打网球",
+              "time": "15:00",
+              "saved": true
+            }
+          ],
+          "interests": [
+            {
+              "activity": "网球",
+              "score": 12,
+              "plans": 1,
+              "recent_days": 0,
+              "rating": 0
+            }
+          ],
+          "versions": {
+            "日程2027-01-04·打网球": 1798549200.0
+          }
+        }
+      }
+    ],
+    "hits": [
+      true
+    ],
+    "clean": true,
+    "facts": {
+      "日程2027-01-04·打网球": "15:00打网球",
+      "运动": "骑行"
+    },
+    "passed": true
+  }
+}

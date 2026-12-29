@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 318" width="760" height="318">
+<rect width="760" height="318" rx="10" fill="#f7f9fb"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#192f40" font-size="15">
+<text x="24" y="35" font-size="19" font-weight="bold">实验四　54 次检查中的两类错误</text>
+<text x="477" y="35" fill="#ad451c">■ 过时仍保留</text>
+<text x="616" y="35" fill="#14667a">■ 有效却休眠</text>
+<text x="24" y="86">永久保留</text>
+<rect x="155" y="69" width="396" height="25" fill="#ad451c"/>
+<text x="353" y="87" text-anchor="middle" fill="white">22</text>
+<text x="561" y="86">共 22 次</text>
+<text x="24" y="141">固定 30 天</text>
+<rect x="155" y="124" width="126" height="25" fill="#ad451c"/>
+<text x="218" y="142" text-anchor="middle" fill="white">7</text>
+<rect x="281" y="124" width="378" height="25" fill="#14667a"/>
+<text x="470" y="142" text-anchor="middle" fill="white">21</text>
+<text x="669" y="141">共 28 次</text>
+<text x="24" y="196">按类型衰减</text>
+<rect x="155" y="179" width="54" height="25" fill="#ad451c"/>
+<text x="182" y="197" text-anchor="middle" fill="white">3</text>
+<rect x="209" y="179" width="126" height="25" fill="#14667a"/>
+<text x="272" y="197" text-anchor="middle" fill="white">7</text>
+<text x="345" y="196">共 10 次</text>
+<text x="24" y="251">类型与频率加权</text>
+<rect x="155" y="234" width="126" height="25" fill="#ad451c"/>
+<text x="218" y="252" text-anchor="middle" fill="white">7</text>
+<rect x="281" y="234" width="54" height="25" fill="#14667a"/>
+<text x="308" y="252" text-anchor="middle" fill="white">3</text>
+<text x="345" y="251">共 10 次</text>
+<text x="24" y="296" fill="#546478">合成时间线 · 每次检查只读取状态，不增加使用次数。条形越短，错误越少。</text></g></svg>
